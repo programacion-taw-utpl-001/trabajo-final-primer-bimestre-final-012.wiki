@@ -24,6 +24,15 @@ Dentro de su [Guia de Usuario](https://bokeh.pydata.org/en/latest/docs/user_guid
 
 Es una librería para Python, que nos permite la manipulación de datos y su análisis. Nos ofrece rápidas y flexibles estructuras y operaciones para el manejo de tablas numéricas, haciendolas más fáciles e intuitivas.
 
+## Guía de Instalación
+### Usuarios de Windows
+
+Para la instalación de Jupyter, Bokeh y Pandas en windos tendremos que ir a la direccion en la que se ha instalado Python, por lo general de manera nativa se ubica en 
+`cd blablabla`
+
+
+
+
 ## Bibliografía
    *  http://docs.python.org.ar/tutorial/3/real-index.html
    *  https://www.coursera.org/learn/aprendiendo-programar-python
