@@ -25,13 +25,49 @@ Dentro de su [Guia de Usuario](https://bokeh.pydata.org/en/latest/docs/user_guid
 Es una librería para Python, que nos permite la manipulación de datos y su análisis. Nos ofrece rápidas y flexibles estructuras y operaciones para el manejo de tablas numéricas, haciendolas más fáciles e intuitivas.
 
 ## Guía de Instalación
-### Usuarios de Windows
+
+### Instalación con pip en Windows
 
 Para la instalación de Jupyter, Bokeh y Pandas en windos tendremos que ir a la direccion en la que se ha instalado Python, por lo general de manera nativa se ubica en 
-`cd blablabla`
 
+```cmd
+cd C:\Users\local_user\AppData\Local\Programs\Python\Python36-32
+```
 
+Seguidamente nos dirigimos hacia la carpeta Scripts que se encuentra dentro del directorio de Instalación de Python
 
+```cmd
+cd Scripts
+```
+Una vez dentro podemos instalar los Scripts necesarios para el uso del presente trabajo.
+Cada línea de comando debe ser ejecutada una vez terminada cada instalación de las librerias
+
+```cmd
+pip3 install jupyterhub
+pip3 install bokeh
+pip3 install pandas
+```
+### Instalación en Linux/Ubuntu
+
+Para iniciar debemos estar seguros de que nuestro sistema esta actualizado, para esto ejecutamos el siguiente comando
+
+```cmd
+sudo apt-get update
+```
+Si queremos actualizar nuestro pip ejecutamos el siguiente comando
+
+```cmd
+pip3 install --upgrade pip
+```
+
+Una vez asegurados que esta acutalizado podemos instalar las 3 librerias desde el terminal con los comandos
+
+```cmd
+pip3 install jupyterhub
+pip3 install --upgrade notebook
+pip3 install bokeh
+pip3 install pandas
+```
 
 ## Bibliografía
    *  http://docs.python.org.ar/tutorial/3/real-index.html
