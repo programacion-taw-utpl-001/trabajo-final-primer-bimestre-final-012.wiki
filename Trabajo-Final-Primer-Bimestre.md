@@ -47,6 +47,15 @@ pip3 install jupyterhub
 pip3 install bokeh
 pip3 install pandas
 ```
+
+Para la visualización del proyecto debemos ejecutar lo siguiente
+
+```cmd
+git clone https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012.git
+cd trabajo-final-primer-bimestre-final-012
+python -m notebook
+```
+
 ### Instalación en Linux/Ubuntu
 
 Para iniciar debemos estar seguros de que nuestro sistema esta actualizado, para esto ejecutamos el siguiente comando
@@ -68,6 +77,47 @@ pip3 install --upgrade notebook
 pip3 install bokeh
 pip3 install pandas
 ```
+Para abrir el proyecto debemos clonarlo; para visualizarlo debemos ejecutar lo siguiente:
+
+```cmd
+git clone https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012.git
+cd trabajo-final-primer-bimestre-final-012
+jupyter notebook
+```
+
+##Introducción
+
+Para la realización de este proyecto nos basaremos en los datos estadísticos que extraeremos de la pagina [Ecuado en Cifras](http://www.ecuadorencifras.gob.ec/institucional/home/) para su posterior presentación y manejo de datos con las librerías antes mencionadas.
+
+## Metodología
+El uso de las librerías anteriormente citadas es indispensable para el desarrollo de este proyecto.
+Lo primero que debemos hacer es leer un archivo ".csv" para ser leído por pandas, para esto usaremos un metodo que se encuentra en pandas llamado **read_csv(nombreFichero,lenguaje_en_uso)** para que se lea y poder albergar la data en una variable que crearemos.
+
+```python
+variable= read_csv("nombreFichero.csv",engine='lenguaje_en_uso')
+```
+Al hacer esto ya tendremos nuestro .csv dentro de una variable para poder usarlo, lo siguiente es que se presenta la data en un "DataFrame" que su funcion es dar la data ordenada y tabulada para una mejor presentación entre filas y columnas.
+
+Otros métodos que seran necesarios durante el trabajo del proyecto son:
+
+* ColumDataSource() Es un metodo muy importante que nos permite el manejo de DataFrame para ser enviados a un metodo figure para que se realice su presentación.
+```python
+source = ColumnDataSource(data=data)
+```
+
+* figure() es un método que nos permite realizar figuras para ser presentadas
+```python
+p = figure(x_range, y_range, plot_height, title,toolbar_location, tools)
+```
+
+* show() Este método nos permite la presentación de la figura que se la pase como parámetro
+```python
+show(parametro)
+```
+
+Con los métodos anteriormente mencionados(que son los más importantes para nuestro proyecto) podremos tener como resultados los siguientes gráficos
+
+
 
 ## Bibliografía
    *  http://docs.python.org.ar/tutorial/3/real-index.html
@@ -91,3 +141,5 @@ pip3 install pandas
 
 
 
+
+***
