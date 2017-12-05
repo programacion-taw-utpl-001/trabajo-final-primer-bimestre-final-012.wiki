@@ -115,8 +115,40 @@ p = figure(x_range, y_range, plot_height, title,toolbar_location, tools)
 show(parametro)
 ```
 
-Con los métodos anteriormente mencionados(que son los más importantes para nuestro proyecto) podremos tener como resultados los siguientes gráficos
+Con los métodos anteriormente mencionados (que son los más importantes para nuestro proyecto) podremos tener como resultados los siguientes gráficos
 
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_Sierra.png |alt=Censo_Sierra]]
+
+Como podemos observar la población censada en Ecuador el 2010 es mayoritaria en Pichincha al contrario que Carchi que vendría a ser la de menor población; también podemos observar que hay mayor cantidad de mujeres que hombres en Pichincha y un poco más equilibrado Carchi con su población.
+
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_provincias_Costa.png |alt=Censo_Costa]]
+
+En esta gráfica podemos observar que Guayaquil predomina sobre todas las demás provincias con con una diferencia demasiado notable en cuanto población y que Santa Elena es la menos poblada y con mayor equilibrio poblacional tanto en hombres como mujeres.
+
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_Oriente.png |alt=Censo_Oriente]]
+
+Como podemos apreciar en el Oriente la provincia de mayor población es Sucumbios y de manera casi igualada esta Morona Santiago y Orellana.
+
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_provincias_Grandes.png|alt=Prov_grandes]]
+
+Con la siguiente gráfica podemos notar que Guayaquil es el predominante entre las provincias más grandes de nuestro país y que con esto viene a ser la provincia con mayor población en el Ecuador.
+
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_provincias_Peque%C3%B1as.png|alt=Prov_peque]]
+
+En esta gráfica podemos observar que Galápagos es la provincia menos poblada del Ecuador, pero al no tener tanta población da paso a que en épocas de turismo esta provincia tenga mayor cavida para turisticas tanto locales como extranjeros.
+
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_Total_p1.png|alt=total1]]
+[[https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/blob/master/Anexos/Censo_Total_p2.png|alt=total2]]
+
+La población total de Ecuador mayor poiblacion en provincias grandes en comparación de las más pequeñas y en relación de las del Oriente.
+
+## Resultados
+ * Los datos usados en este proyecto son realizados con datos desactualizados ya que son del año 2010
+ * Las provincias de mayor población son Pichincha y Guayaquil
+ * Las provincias de menor población son Galápagos y Zamora Chinchipe
+
+## Conclusión
+Para finalizar, la poblacion del Ecuador es muy diversa e independiente de las provincias, pueden ser atractivos turisticos de gran potencial pero aun asi no es razon para ser más o menos poblada.
 
 
 ## Bibliografía
@@ -135,7 +167,10 @@ Con los métodos anteriormente mencionados(que son los más importantes para nue
    *  https://pandas.pydata.org/
 
 
-
+## Anexos
+   * Imagenés(png):
+https://github.com/programacion-taw-utpl-001/trabajo-final-primer-bimestre-final-012/tree/master/Anexos
+ 
 
 
 
