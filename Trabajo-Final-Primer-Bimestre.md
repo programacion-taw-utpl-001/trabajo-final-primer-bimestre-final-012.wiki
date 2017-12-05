@@ -11,12 +11,34 @@ La facilidad de tipado, y su limpia sintaxis hace de Python un lenguaje para el 
 
 La filosofía de Python trata en que la sintaxis favorezca a que sea un código legible.
 
-### Bibliografía
+### JupyterHub
+
+Es una aplicación web de código abierto que nos permite crear y compartir documentos con un enfoque al modulado estadístico.
+
+### Bokeh
+
+Es una libreria interactiva de Python que nos ayuda para presentacion de datos en navegadores. Es elegantem y nos permite crear graficas interactivas de manera sencilla.
+Dentro de su [Guia de Usuario](https://bokeh.pydata.org/en/latest/docs/user_guide.html) podremos encontrar algunos ejemplos de gráficas con las que podemos tomar como ejemplares al querer usar esta librería.
+
+### Pandas
+
+Es una librería para Python, que nos permite la manipulación de datos y su análisis. Nos ofrece rápidas y flexibles estructuras y operaciones para el manejo de tablas numéricas, haciendolas más fáciles e intuitivas.
+
+## Bibliografía
    *  http://docs.python.org.ar/tutorial/3/real-index.html
    *  https://www.coursera.org/learn/aprendiendo-programar-python
    *  https://es.wikipedia.org/wiki/Python
    *  https://bokeh.pydata.org/en/latest/
    *  http://www.maestrosdelweb.com/introspectiva-guido-van-rossum-python/
+   *  https://bokeh.pydata.org/en/latest/docs/user_guide.html
+   *  https://github.com/bokeh/bokeh
+   *  http://jupyter.org/
+   *  http://jupyterhub.readthedocs.io/en/latest/quickstart.html
+   *  https://github.com/jupyterhub/jupyterhub
+   *  https://en.wikipedia.org/wiki/Pandas_(software)
+   *  https://pandas.pydata.org/pandas-docs/stable/
+   *  https://pandas.pydata.org/
+
 
 
 
